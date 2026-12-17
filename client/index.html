@@ -1,24 +1,30 @@
-<html>
-<head>
-    <title>App</title>
-</head>
-<body>
-    <div>
-        <div>
-            <a href="#">Kumasi Fabric Market</a>
-            <a href="#fabrices">Fabric</a>
-            <a href="#basket">Basket</a>
-        </div>
-    </div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kumasi Fabric Market</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="flex justify-between items-center">
+        <a href="#">Kumasi Fabric Market</a>
+        <ul class="hidden md:flex gap-4">
+          <li><a href="#fabric">Fabric</a></li>
+          <li><a href="#basket">Basket</a></li>
+        </ul>
+      </nav>
+    </header>
 
-    <div>
-        <div id="root"></div>
-    </div>
+    <main>
+      <div id="root"></div>
+    </main>
 
-    <div>
-        <p>&copy; 2026 Kumasi Fabric Market</p>
-    </div>
+    <footer class="bg-gray-800 text-white text-center">
+      <p>&copy; 2026 Kumasi Fabric Market</p>
+    </footer>
 
     <script type="module" src="/src/main.jsx"></script>
-</body>
+  </body>
 </html>
